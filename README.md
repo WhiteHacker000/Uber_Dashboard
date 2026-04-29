@@ -1,12 +1,14 @@
 # Uber Trips Data Analytics Dashboard 🚖
 
+**[🌐 View the Live Dashboard on Tableau Public](https://public.tableau.com/views/UBER_DASHBOARD_17774874825370/Dashboard1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
+
 A comprehensive data analytics dashboard built in Tableau to visualize and analyze Uber trips data. This project explores key metrics such as distance traveled, fare amounts, payment methods, and geographic distribution across major US cities.
 
 ## 📸 Dashboard Preview
-![Uber Dashboard Preview](Screenshot%202026-03-15%20at%201.22.16%E2%80%AFPM.png)
+![Uber Dashboard Preview](assets/Screenshot%202026-03-15%20at%201.22.16%E2%80%AFPM.png)
 
 ## 📊 Dataset Overview
-The project uses the `uber_trips_dataset_50k.csv` dataset, which contains 50,000 anonymized trips.
+The project uses the `data/uber_trips_dataset_50k.csv` dataset, which contains 50,000 anonymized trips.
 
 **Key Data Points:**
 - **Geographic Data:** `pickup_lat`, `pickup_lng`, `drop_lat`, `drop_lng`, `city`
@@ -25,7 +27,7 @@ The project uses the `uber_trips_dataset_50k.csv` dataset, which contains 50,000
    git clone https://github.com/yourusername/uber-dashboard.git
    ```
 3. Open the `UBER_DASHBOARD.twb` file using Tableau.
-4. If prompted to locate the data source, navigate to the `uber_trips_dataset_50k.csv` file within the same folder.
+4. If prompted to locate the data source, navigate to the `data/` folder to find `uber_trips_dataset_50k.csv`.
 
 ## 💡 Key Insights
 * Use the dashboard to explore pickup and drop-off hotspots dynamically.
